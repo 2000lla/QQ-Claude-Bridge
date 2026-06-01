@@ -1,0 +1,21 @@
+{
+  "name": "qq-claude-bridge",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "QQ bot bridge for Claude — send/receive messages via QQ",
+  "scripts": {
+    "build": "tsc",
+    "start": "node --import tsx src/bridge.ts",
+    "dev": "tsx watch src/bridge.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.55.0",
+    "ws": "^8.20.1"
+  },
+  "devDependencies": {
+    "@types/ws": "^8.18.1",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}
